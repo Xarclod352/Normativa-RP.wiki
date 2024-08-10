@@ -17,7 +17,7 @@ POLICÍAS: Mínimo 4 policías CONECTADOS (respetando +1)
 
 **PROHIBICIONES**: No se podrá asaltar en zonas seguras ni campear estas, esta prohibido robar comida y agua, no se podrán asaltar funcionarios de SAMU ni mecánicos en servicio. (hacer esto será sancionado administrativamente) 
 
-**SE PODRÁ ABATIR SOLO SI ES NECESARIO O SI HAY UNA NULA VALORACIÓN DE VIDA. **
+**SE PODRÁ ABATIR SOLO SI ES NECESARIO O SI HAY UNA NULA VALORACIÓN DE VIDA.**
 
 # SECUESTRO A CIVILES:
 POLICÍAS: Mínimo 7 policías CONECTADOS (respetando +1)
