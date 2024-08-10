@@ -104,7 +104,7 @@ POLICÍAS: Mínimo 7 policías CONECTADOS (respetando +1)
 
 **PROHIBICIONES**: No se podrá rolear de rehén a "cajero". El tiempo máximo de negociaciones es 10 minutos, es OBLIGATORIO el uso de un arma de fuego, no se podrá con armas blancas. Si la policía no acude al lugar 15 minutos lanzado el entorno, los asaltantes podrán escapar y tendrán que enviar un /entorno de escape de robo a joyeria.
 
-- ROBO A BANCO CENTRAL:
+# ROBO A BANCO CENTRAL:
 - POLICÍAS: Mínimo 10 policías DISPONIBLES (respetando +1)
 
 - MINÍMO PERMITIDO: 9 integrante
